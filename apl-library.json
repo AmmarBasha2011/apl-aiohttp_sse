@@ -1,0 +1,20 @@
+{
+  "name": "aiohttp_sse",
+  "package": "aiohttp-sse",
+  "version": "1.0.0",
+  "title": "مكتبة aiohttp_sse — مكتبة aiohttp_sse للغة APL للغة APL",
+  "description": "مكتبة aiohttp_sse للغة APL. كلمات عربية للغة APL تلف حزمة aiohttp_sse.",
+  "entry": "aiohttp_sse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp-sse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiohttp_sse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiohttp_sse"
+}
